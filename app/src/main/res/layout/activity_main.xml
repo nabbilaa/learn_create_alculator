@@ -6,20 +6,68 @@
     android:orientation="vertical"
     android:padding="16dp">
 
+    <ImageView
+        android:id="@+id/img_user"
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:src="@drawable/bila"
+        android:layout_marginBottom="20dp"
+        android:scaleType="centerCrop"
+        android:background="@drawable/rounded_image"
+        android:clipToOutline="true"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Hello Bila!"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginBottom="20dp" />
+
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="Welcome to Simple Calculator"
-        android:textSize="20sp"
-        android:textStyle="bold"
+        android:textSize="15sp"
         android:gravity="center"
         android:layout_marginBottom="20dp" />
 
     <Button
         android:id="@+id/btn_start"
         android:layout_width="match_parent"
-        android:layout_height="wrap_content"
+        android:layout_height="60dp"
         android:layout_margin="16dp"
-        android:text="@string/mulai_kalkulator" />
+        android:text="@string/mulai_kalkulator"
+        android:backgroundTint="#800000"
+        android:textColor="#FFFF"/>
+
+    <Button
+        android:id="@+id/btn_data_received"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_marginTop="16dp"
+        android:backgroundTint="#800000"
+        android:textColor="#FFFF"
+        android:text="@string/data_received"/>
+
+    <Button
+        android:id="@+id/btn_move_with_object"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_marginTop="16dp"
+        android:backgroundTint="#800000"
+        android:textColor="#FFFF"
+        android:text="@string/move_to_move_activity"/>
+
+    <Button
+        android:id="@+id/btn_dial_number"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_marginTop="16dp"
+        android:backgroundTint="#800000"
+        android:textColor="#FFFF"
+        android:text="@string/dial_number"/>
+
 
 </LinearLayout>

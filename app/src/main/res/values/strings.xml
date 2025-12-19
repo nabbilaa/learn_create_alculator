@@ -8,6 +8,10 @@
     <string name="divide">/</string>
     <string name="calculate">Hitung</string>
     <string name="result">Hasil</string>
-    <string name="move_to_move_activity">Move to Move Activity</string>
+    <string name="move_to_move_activity">Move to Activity</string>
     <string name="mulai_kalkulator">Start Calculator</string>"
+    <string name="data_received">Profile Developer</string>
+    <string name="object_received">Object Received</string>
+    <string name="profile">Data Received</string>
+    <string name="dial_number">Dial Number</string>
 </resources>
